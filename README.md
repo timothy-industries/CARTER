@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/cover.png" alt="Cover of The Cybersecurity Lawbook — CARTER, the security lawbook and enforcement protocol for AI-built apps: 235 laws, four playbooks, nine gates, fifteen prohibitions" width="100%">
+</p>
+
 # CARTER
 
 **The security lawbook and enforcement protocol for AI-built apps.**
