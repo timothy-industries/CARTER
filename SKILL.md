@@ -4,7 +4,7 @@ description: "CARTER — vibe-coded app security and AI-built app security check
 license: Apache-2.0 (skill and scanner); CC BY 4.0 (lawbook text — see LICENSE-LAWBOOK)
 compatibility: Works with any agent that reads the agentskills.io SKILL.md format (Claude Code, Codex, Cursor, Copilot, Gemini). The scanner needs Python 3, standard library only.
 metadata:
-  author: DANCA Media
+  author: TIMOTHY
   version: "1.1.0"
 ---
 

@@ -82,13 +82,12 @@ product.
 The skill and the scanner are **Apache-2.0** ([LICENSE](LICENSE)).
 The lawbook text, checks, and mapping are **CC BY 4.0**
 ([LICENSE-LAWBOOK](LICENSE-LAWBOOK)) — attribution carries the
-DANCA Media name into every fork. See [NOTICE](NOTICE).
+TIMOTHY name into every fork. See [NOTICE](NOTICE).
 
 ## Author
 
-CARTER is written and maintained by **DANCA Media**
-([danca.world](https://danca.world)), from the enforcement record of
-a live platform estate: every law in this book began as a real
+CARTER is written and maintained by **TIMOTHY**, from the
+enforcement record of a live platform estate: every law in this book began as a real
 finding, a real incident, or a published failure that mapped to one.
 The amendment record at the back of the lawbook is the changelog —
 each new law arrives the way the existing ones did, earned.
