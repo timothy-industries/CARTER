@@ -4,6 +4,8 @@
 
 # CARTER
 
+The live door this book grades: [Website Security Audit & Hardening](https://timothy.stitchverse.net/security) — TIMOTHY's Security door, graded against this book.
+
 **The security lawbook and enforcement protocol for AI-built apps.**
 235 laws, nine blocking gates, one runnable check per law — for
 vibe-coded app security, Supabase security, and small platform
