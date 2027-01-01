@@ -12,12 +12,12 @@ vibe-coded app security, Supabase security, and small platform
 estates that ship with AI help.
 
 ```bash
-# Install the skill (Claude Code; other agents: copy SKILL.md + the book into your skills folder)
-git clone https://github.com/timothy-industries/CARTER.git ~/.claude/skills/carter
+# Clone the book and its scanner
+git clone https://github.com/timothy-industries/CARTER.git
 
 # Run the read-only scanner against a site you own
 printf 'https://your-site.example/\n' > targets.txt
-python3 carter/scanner/carter-scan.py targets.txt -o register.md
+python3 CARTER/scanner/carter-scan.py targets.txt -o register.md
 ```
 
 ## The problem
@@ -58,9 +58,6 @@ CARTER is that lawbook, enforced:
 - **[MAPPING.md](MAPPING.md)** — every law mapped to NIST CSF 2.0,
   OWASP, and CIS Controls v8.1, so you can find the law by the
   framework you already answer to.
-- **[SKILL.md](SKILL.md)** — the method as an agent skill
-  (agentskills.io format): cite by number, verify at the source, run
-  the gates, convictions become checks.
 - **[scanner/](scanner/)** — a read-only probe (Python stdlib only)
   that grades headers as served at the edge, probes the
   backup/config exposure classes, and checks robots.txt and
@@ -81,7 +78,7 @@ product.
 
 ## License
 
-The skill and the scanner are **Apache-2.0** ([LICENSE](LICENSE)).
+The scanner is **Apache-2.0** ([LICENSE](LICENSE)).
 The lawbook text, checks, and mapping are **CC BY 4.0**
 ([LICENSE-LAWBOOK](LICENSE-LAWBOOK)) — attribution carries the
 TIMOTHY name into every fork. See [NOTICE](NOTICE).

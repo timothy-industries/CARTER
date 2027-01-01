@@ -5,9 +5,9 @@ Author and maintainer: TIMOTHY
 
 Licensing, by part:
 
-  - The agent skill (SKILL.md), the scanner (scanner/), and all other
-    code in this repository are licensed under the Apache License,
-    Version 2.0. See the LICENSE file.
+  - The scanner (scanner/) and all other code in this repository are
+    licensed under the Apache License, Version 2.0. See the LICENSE
+    file.
 
   - The lawbook text (LAWBOOK.md), the checklists (CHECKS.md), and the
     framework mapping (MAPPING.md) are licensed under the Creative
