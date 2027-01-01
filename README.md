@@ -13,7 +13,7 @@ estates that ship with AI help.
 
 ```bash
 # Install the skill (Claude Code; other agents: copy SKILL.md + the book into your skills folder)
-git clone https://github.com/blackadidanca/carter.git ~/.claude/skills/carter
+git clone https://github.com/timothy-industries/CARTER.git ~/.claude/skills/carter
 
 # Run the read-only scanner against a site you own
 printf 'https://your-site.example/\n' > targets.txt
