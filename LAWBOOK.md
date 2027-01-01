@@ -2,7 +2,7 @@
 
 ## The golden rulebook and lawbook of security, privacy, and platform integrity for small platform estates
 
-**By DANCA Media.** This is the public edition of the lawbook CARTER
+**By TIMOTHY.** This is the public edition of the lawbook CARTER
 enforces. The internal edition carries the same laws with an
 operational register — live states, owners, and deployment specifics —
 that is not published. What is published here is the law itself: every
